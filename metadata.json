@@ -1,0 +1,6 @@
+{
+  "name": "Verve Social",
+  "description": "A modern, mobile-responsive social media web application with real-time feeds, photo and video sharing, comments, likes, and Firebase authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
